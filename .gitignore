@@ -1,0 +1,23 @@
+# Hardhat
+artifacts/
+cache/
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+
+# Coverage
+coverage/
+coverage.json
+
+# Typechain
+typechain/
+typechain-types/
+
+# Misc
+.DS_Store
+dist/
+
